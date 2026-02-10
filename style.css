@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #222;
+    padding: 15px 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu a i {
+    margin-right: 6px;
+}
+
+.menu a:hover {
+    color: #00c3ff;
+}
+
+.social {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    font-size: 20px;
+}
+
+.opis {
+    padding: 30px;
+}
